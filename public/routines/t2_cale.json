@@ -1,0 +1,41 @@
+{
+  "agent": "t2_cale",
+  "week": [
+    {
+      "day": "*",
+      "t": "08:30",
+      "do": "morning lectures — declaration theory, the same worn examples that still work",
+      "at": "the_seat/training_complex"
+    },
+    {
+      "day": "*",
+      "t": "16:00",
+      "do": "marks assessments. some numbers take longer to write than others",
+      "at": "the_seat/training_complex",
+      "state": "idle"
+    },
+    {
+      "day": "d5",
+      "t": "11:00",
+      "do": "quota correspondence with the registry. his least favorite hand to write in",
+      "at": "the_seat/training_complex"
+    },
+    {
+      "day": "d6",
+      "t": "17:00",
+      "do": "garden circuit with Veyla, talking about anything else",
+      "at": "the_seat/training_complex",
+      "copresent": [
+        "t2_veyla"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±15min",
+    "skip_chance": 0.04,
+    "variant_pool": [
+      "keeps a struggling student back to ask them an easier question they can win",
+      "chalk on the sleeve by nine, always the same sleeve"
+    ]
+  }
+}

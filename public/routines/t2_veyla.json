@@ -1,0 +1,51 @@
+{
+  "agent": "t2_veyla",
+  "week": [
+    {
+      "day": "*",
+      "t": "07:45",
+      "do": "opens the hall, walks the stacks once before admitting anyone",
+      "at": "the_seat/records_hall"
+    },
+    {
+      "day": "*",
+      "t": "13:00",
+      "do": "reads at her desk, ruler under the line",
+      "at": "the_seat/records_hall",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "18:00",
+      "do": "reshelves alone. the discrepancy ledger is third shelf, west wall. she does not look at it. mostly",
+      "at": "the_seat/records_hall",
+      "state": "idle"
+    },
+    {
+      "day": "d2",
+      "t": "10:00",
+      "do": "receives the weekly reports, stamps received, files by protocol",
+      "at": "the_seat/records_hall",
+      "copresent": [
+        "t2_monitor"
+      ]
+    },
+    {
+      "day": "d6",
+      "t": "17:00",
+      "do": "walks the garden circuit with Cale, talking about anything else",
+      "at": "the_seat/training_complex",
+      "copresent": [
+        "t2_cale"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±10min",
+    "skip_chance": 0.02,
+    "variant_pool": [
+      "re-squares a stack that was square",
+      "stands at the west wall a moment longer than reshelving requires"
+    ]
+  }
+}

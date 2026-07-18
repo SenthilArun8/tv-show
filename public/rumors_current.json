@@ -1,0 +1,44 @@
+{
+  "rumors": [
+    {
+      "id": "rmr_fixture_01",
+      "district": "the_gate/market",
+      "title": "Dock Talk",
+      "body": "Sixty per mooring they're asking at Farwatch now, and double if you argue. My cousin heard it off a crewman."
+    },
+    {
+      "id": "rmr_fixture_02",
+      "district": "the_gate/harbourfront",
+      "title": "Quay Note",
+      "body": "The detail was down the lower Veil rows fifth-day. Asking about paper. Marta's man says two houses didn't open and nothing's happened since. Yet."
+    },
+    {
+      "id": "rmr_fixture_03",
+      "district": "eastfield/granary",
+      "title": "Field Talk",
+      "body": "Assessor's been asking after granaries in the east, someone said. Could be Southmere first. Could be nothing."
+    },
+    {
+      "id": "rmr_d1_scribe_left",
+      "district": "the_gate/harbourfront",
+      "title": "Dock Talk",
+      "body": "A Scribe walked off her route this morning and didn't come back — took passage on a cargo skiff, south-east, same-day. Nobody at the window would confirm it, which everybody's taking as confirmation."
+    },
+    {
+      "id": "rmr_d2_saltwatch_farwatch",
+      "district": "farwatch/quay",
+      "title": "Tavern Scrap",
+      "body": "Grey-sloop crew came through saying some outsiders sorted out a permit mess down at Saltwatch. Nets, or the paperwork on them. Take it for what a tavern story's worth.",
+      "activates_at": "2026-01-03T00:00:00.000Z",
+      "$comment": "ripples_d2 schedule: reaches Farwatch D3 via grey-sloop traffic (Ilsa's log)."
+    },
+    {
+      "id": "rmr_d2_saltwatch_the_gate",
+      "district": "the_gate/market",
+      "title": "Dock Talk",
+      "body": "That scribe girl who sorted out Saltwatch's nets — someone's cousin swears she was Cradle-born. Off the north lanes. Imagine that.",
+      "activates_at": "2026-01-04T00:00:00.000Z",
+      "$comment": "ripples_d2 schedule: reaches The Gate D4-D5 (the QualityBar's rmr_fixture_04, held back in Stage 1 until Saltwatch actually aired)."
+    }
+  ]
+}

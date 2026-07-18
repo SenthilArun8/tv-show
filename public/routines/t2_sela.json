@@ -1,0 +1,57 @@
+{
+  "agent": "t2_sela",
+  "week": [
+    {
+      "day": "*",
+      "t": "05:30",
+      "do": "lights the stove, burns the first batch on purpose, eats it standing",
+      "at": "the_gate/harbourfront"
+    },
+    {
+      "day": "*",
+      "t": "11:30",
+      "do": "midday rush — draft crews fed first, ledger creatively kept",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_dovan",
+        "t2_brannic",
+        "t2_pell",
+        "t2_nissa"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "20:30",
+      "do": "tries the chowder again after close, alone. pours most of it out",
+      "at": "the_gate/harbourfront",
+      "state": "idle"
+    },
+    {
+      "day": "d3",
+      "t": "15:00",
+      "do": "walks to the Veil with a covered pot",
+      "at": "the_gate/the_veil",
+      "copresent": [
+        "t2_dovan"
+      ]
+    },
+    {
+      "day": "d6",
+      "t": "09:00",
+      "do": "market morning — argues prices she intends to pay anyway",
+      "at": "the_gate/market",
+      "copresent": [
+        "t2_nissa",
+        "t2_fenn"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±25min",
+    "skip_chance": 0.04,
+    "variant_pool": [
+      "feeds a gull she claims to hate",
+      "sharpens knives that are already sharp"
+    ]
+  }
+}

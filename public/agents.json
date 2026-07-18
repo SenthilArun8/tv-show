@@ -1,0 +1,547 @@
+{
+  "$comment": "TFE Tier 2 seed cast — The Cradle. Batches 1+2, locked by Senthil 2026-07-17, cast-state-rewind + t2_orin_wall canon-collision fix 2026-07-18. Schema per TFE_World_Simulation_Spec.md §3. Main cast (Tier 1) intentionally excluded — they run on the authored thread. Sympathies: -1..1 toward each pole. witness_mass / imperial_heat: 0..1 starting values.",
+  "agents": [
+    {
+      "id": "t2_pell",
+      "tier": 2,
+      "name": "Pell",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.2, "discordant": 0.1 },
+      "occupation": "harbor scribe, departures window",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "harbourfront" },
+      "goal_stack": [
+        { "goal": "keep_his_window_quiet", "urgency": 0.5 },
+        { "goal": "quietly_delay_new_permit_reclassifications", "urgency": 0.6 }
+      ],
+      "relationships": [
+        { "agent": "t2_halden", "kind": "same_administration_different_floors", "valence": -0.2 },
+        { "agent": "t2_corvane", "kind": "processes_his_filings", "valence": -0.3 },
+        { "agent": "t2_nissa", "kind": "lets_her_wait_out_rain_by_his_window", "valence": 0.5 }
+      ],
+      "tells": ["stamps twice, signs once", "folds completed forms into perfect thirds before filing"],
+      "voice": "Measured, procedural courtesy with something human underneath. Never editorializes about the Empire; his stamp does it for him.",
+      "canon_notes": "RENAMED FROM 'ORIN' (canon collision — the Episode 1 script establishes Orin as the Un-Named man at the wall, see t2_orin_wall). Pell has no Elara connection. His discretion habit is his own: twenty years at the window taught him exactly how much slowness the forms will tolerate, and lately he uses all of it. The earlier 'processed Elara's departure papers' note came from outdated reference docs and is VOID — no such scene exists in the script.",
+      "witness_mass": 0.4,
+      "imperial_heat": 0.15,
+      "flags": []
+    },
+    {
+      "id": "t2_monitor",
+      "tier": 2,
+      "name": null,
+      "unnamed": true,
+      "descriptor": "the Monitor",
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.6, "discordant": -0.2 },
+      "occupation": "junior Resonance Corps monitor, Section Twelve instrument post",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "section_twelve" },
+      "goal_stack": [
+        { "goal": "get_one_report_acknowledged", "urgency": 0.8 },
+        { "goal": "maintain_private_duplicate_ledger", "urgency": 0.6 }
+      ],
+      "relationships": [
+        { "agent": "t2_veyla", "kind": "reports_route_through_her_office", "valence": 0.1, "aware_of_other": false },
+        { "agent": "t2_halden", "kind": "his_open_file_is_their_report", "valence": 0.0, "aware_of_other": false }
+      ],
+      "tells": ["beautiful meticulous handwriting", "takes every reading twice", "keeps a personal duplicate ledger they are not supposed to have"],
+      "voice": "Earnest, rigorous, formally correct. Never loses composure. The comedy is the gap between their certainty and what they can prove — never slapstick. They are right; the world doesn't care.",
+      "canon_notes": "CANON (Episode 1): witnessed the Section Twelve breach; filed 'unregistered Sight event, 0700'; response: 'no anomaly noted.' NO CANONICAL NAME — do not invent one. Later world-time: leaves to trail the crew one stop behind. The duplicate ledger is a slow fuse: a complete accurate record of things the Empire says never happened.",
+      "witness_mass": 0.2,
+      "imperial_heat": 0.25,
+      "flags": ["canon_anchor", "slow_fuse", "future_traveler"]
+    },
+    {
+      "id": "t2_sela",
+      "tier": 2,
+      "name": "Sela",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": -0.4, "discordant": 0.2 },
+      "occupation": "net-shed cook, harbourfront",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "harbourfront" },
+      "goal_stack": [
+        { "goal": "feed_draft_conscripts_extra_without_quota_office_noticing", "urgency": 0.7 },
+        { "goal": "reconstruct_husbands_chowder_recipe", "urgency": 0.5 },
+        { "goal": "see_son_through_his_draft_term", "urgency": 0.9 }
+      ],
+      "relationships": [
+        { "agent": "t2_dovan", "kind": "son", "valence": 0.95 },
+        { "agent": "t2_brannic", "kind": "his_blind_eye_feeds_her_skimming", "valence": 0.4, "unspoken": true },
+        { "agent": "t2_nissa", "kind": "calls_her_a_nuisance_feeds_her_anyway", "valence": 0.6 },
+        { "agent": "t2_corvane", "kind": "assessed_the_supper_room_she_lost", "valence": -0.7 }
+      ],
+      "tells": ["burns the first batch on purpose, eats it herself", "talks to the pot more than the customers"],
+      "voice": "Gruff shorthand that everyone within a hundred yards knows is love. Complains at people as a way of checking on them.",
+      "canon_notes": "PERSONAL STORY (surfaces only through accumulation, never stated): ran a supper room with her late husband for twenty years; debts surfaced at his death; the building was assessed and lost. The burnt first batch was HIS habit — she no longer remembers why he did it. The chowder recipe is unrecoverable because no one else remembers the taste. Her cooking for dock crews IS the supper room, continued out of habit of care.",
+      "witness_mass": 0.6,
+      "imperial_heat": 0.2,
+      "flags": ["arc_candidate"]
+    },
+    {
+      "id": "t2_dovan",
+      "tier": 2,
+      "name": "Dovan",
+      "unnamed": false,
+      "faction": "conscripted",
+      "sympathies": { "orthodoxy": -0.5, "discordant": 0.1 },
+      "occupation": "Anchor-Draft conscript, Citadel facing maintenance",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "the_veil" },
+      "goal_stack": [
+        { "goal": "finish_draft_term_before_name_starts_slipping", "urgency": 0.85 },
+        { "goal": "hide_drift_symptoms_from_overseer_and_mother", "urgency": 0.7 }
+      ],
+      "relationships": [
+        { "agent": "t2_sela", "kind": "mother", "valence": 0.9 },
+        { "agent": "t2_brannic", "kind": "overseer_who_was_once_a_conscript", "valence": 0.3 }
+      ],
+      "tells": ["touches the doorframe twice on entering", "counts his remaining term on his fingers when he thinks no one watches"],
+      "voice": "Short, tired, deflects with dock humor. Changes the subject when the work is mentioned.",
+      "canon_notes": "THE SLOW TRAGEDY: long-term Draft service erodes identity coherence (canon: Anchor-Draft → Drift symptoms). His tells are SCHEDULED TO DEGRADE across weeks — the doorframe touch becomes uncertain ('did I already?'), the finger-count loses its place. Pinned viewers watch Drift Syndrome happen. Director: degrade slowly, never announce.",
+      "witness_mass": 0.3,
+      "imperial_heat": 0.1,
+      "flags": ["scheduled_degradation", "arc_candidate"]
+    },
+    {
+      "id": "t2_corvane",
+      "tier": 2,
+      "name": "Corvane",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.7, "discordant": -0.5 },
+      "occupation": "traveling Definition Rating assessor",
+      "home": { "island": "cradle", "settlement": "the_seat", "locale": "assessor_lodgings" },
+      "goal_stack": [
+        { "goal": "strong_quarterly_numbers_for_transfer_to_the_seat_registry", "urgency": 0.8 },
+        { "goal": "find_undeclared_high_rating_objects", "urgency": 0.7 }
+      ],
+      "relationships": [
+        { "agent": "t2_quenna", "kind": "her_granary_is_on_his_schedule", "valence": -0.1, "asymmetric_note": "she fears the date; he doesn't know her name yet" },
+        { "agent": "t2_sela", "kind": "assessed_her_supper_room_years_ago", "valence": 0.0, "asymmetric_note": "he does not remember; she does" },
+        { "agent": "t2_pell", "kind": "files_through_his_window", "valence": -0.2 }
+      ],
+      "tells": ["raps objects once with a knuckle before pricing", "will not sit in a chair he has not assessed"],
+      "voice": "Politely relentless. Speaks in valuations. Compliments things by their rating potential, which he believes is a compliment.",
+      "canon_notes": "STANDING OPERATION: his assessment schedule is published sim data — a route that generates collision candidates every window. Not cruel; worse, diligent. The director escalates his loaded visits into next-day routine generation for whoever he's visiting.",
+      "witness_mass": 0.45,
+      "imperial_heat": 0.05,
+      "flags": ["standing_operation", "story_seeding_machine"]
+    },
+    {
+      "id": "t2_nissa",
+      "tier": 2,
+      "name": "Nissa",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": -0.1, "discordant": 0.1 },
+      "occupation": "harbor child, message runner",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "harbourfront" },
+      "goal_stack": [
+        { "goal": "save_fares_for_passage_to_the_terraces", "urgency": 0.6, "note": "she has never told anyone why" },
+        { "goal": "know_every_hull_in_the_harbour", "urgency": 0.4 }
+      ],
+      "relationships": [
+        { "agent": "t2_sela", "kind": "fed_without_ceremony", "valence": 0.7 },
+        { "agent": "t2_ilsa", "kind": "idolizes_the_keeper", "valence": 0.9, "unspoken": true },
+        { "agent": "t2_pell", "kind": "shelters_by_his_window_in_rain", "valence": 0.5 },
+        { "agent": "t2_fenn", "kind": "runs_his_deliveries", "valence": 0.6 }
+      ],
+      "tells": ["sits the same bollard every dusk", "names the ships under her breath as they come in"],
+      "voice": "Fast, precise about boats, evasive about herself. Corrects adults on hull names and is always right.",
+      "canon_notes": "Witnesses everything — natural rumor-mill node. Canon: children respond to Kaelen; if the crew thread returns, she's the one who talks to him. Her ship-naming is a child unknowingly performing maintenance ritual on the whole harbour. Ilsa is who she becomes in fifty years; neither has said so.",
+      "witness_mass": 0.5,
+      "imperial_heat": 0.0,
+      "flags": ["rumor_node", "kaelen_affinity"]
+    },
+    {
+      "id": "t2_tess",
+      "tier": 2,
+      "name": "Tess",
+      "unnamed": false,
+      "faction": "weaver_hidden",
+      "sympathies": { "orthodoxy": -0.8, "discordant": 0.7 },
+      "occupation": "sail-mender, loft above the chandlery",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "harbourfront" },
+      "goal_stack": [
+        { "goal": "get_instrument_piece_off_island_to_someone_young_enough_to_learn", "urgency": 0.75 },
+        { "goal": "keep_the_songs_alive_in_the_mending", "urgency": 0.8 },
+        { "goal": "choose_a_navigator_she_can_trust", "urgency": 0.6 }
+      ],
+      "relationships": [
+        { "agent": "t2_fenn", "kind": "landlord_below_and_the_door_she_will_knock_on", "valence": 0.5, "unspoken": true },
+        { "agent": "t2_halden", "kind": "his_sweeps_are_what_finds_people_like_her", "valence": -0.6, "aware_of_other": false }
+      ],
+      "tells": ["hums three notes and stops", "mends things nobody asked her to mend"],
+      "voice": "Kind, brief, deflects with work. Answers questions about the past by talking about the stitch in her hands.",
+      "canon_notes": "VIEWER-FACING VERSION (keep it this simple): an old woman who knows the songs from before the Empire, which the Empire made disappear. She doesn't sing them — she hums three notes and stops, and stitches the rhythms into her mending. She wants her hidden instrument piece smuggled to someone young enough to learn. A grandmother smuggling music. DIRECTOR-FACING: Weaver tradition (Burning Path, oral history custodian) — the jargon never reaches the audience. The caption line 'two brothers, the same three notes, hummed twice' is canonized as a fragment of her song.",
+      "witness_mass": 0.35,
+      "imperial_heat": 0.45,
+      "flags": ["arc_candidate", "high_stakes_quiet_life"]
+    },
+    {
+      "id": "t2_halden",
+      "tier": 2,
+      "name": "Halden",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.75, "discordant": -0.4 },
+      "occupation": "liaison officer — schedules the censor detail's sweeps",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "citadel" },
+      "goal_stack": [
+        { "goal": "close_the_open_file_unregistered_sight_event_section_twelve_0700", "urgency": 0.7 },
+        { "goal": "keep_operations_orderly_and_below_incident_thresholds", "urgency": 0.6 },
+        { "goal": "see_niece_through_scribing_school", "urgency": 0.5 }
+      ],
+      "relationships": [
+        { "agent": "t2_monitor", "kind": "their_report_is_his_open_file", "valence": 0.0, "aware_of_other": false },
+        { "agent": "t2_veyla", "kind": "requests_records_from_her_archive", "valence": 0.2 },
+        { "agent": "t2_brannic", "kind": "his_crew_maintains_haldens_building", "valence": 0.3 }
+      ],
+      "tells": ["reads standing orders aloud to himself before signing", "will not say the word 'wraith' — only 'the detail'", "gives herb cuttings from his office sill to colleagues"],
+      "voice": "Mild, thorough, genuinely warm about small things. Mentions the niece too often. The audience keeps waiting for the mask to slip; there is no mask.",
+      "canon_notes": "AVERAGE-MAN DEPTH BY DESIGN — no origin story, no perspectives. He believes the district is calmer after the detail passes, the way a street is calmer after washing. The unsettling thing is that nothing about him is unsettling: an ordinary conscientious man whose ordinary conscientious work is erasure.",
+      "witness_mass": 0.4,
+      "imperial_heat": 0.0,
+      "flags": ["standing_operation"]
+    },
+    {
+      "id": "t2_veyla",
+      "tier": 2,
+      "name": "Veyla",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.5, "discordant": 0.0 },
+      "occupation": "senior registrar, records hall of The Seat",
+      "home": { "island": "cradle", "settlement": "the_seat", "locale": "records_hall" },
+      "goal_stack": [
+        { "goal": "resolve_the_registry_discrepancy_herself_before_anyone_notices_her_interest", "urgency": 0.65 },
+        { "goal": "keep_the_hall_in_perfect_order", "urgency": 0.5 }
+      ],
+      "relationships": [
+        { "agent": "t2_monitor", "kind": "their_reports_cross_her_desk", "valence": 0.1, "aware_of_other": false },
+        { "agent": "t2_halden", "kind": "fulfills_his_records_requests", "valence": 0.2 },
+        { "agent": "t2_cale", "kind": "old_colleagues_at_the_seat", "valence": 0.4 }
+      ],
+      "tells": ["reads with a ruler under the line", "permits no one else to reshelve"],
+      "voice": "Precise, low, unhurried. Answers exactly the question asked and not one word more — which is how you know which questions worry her.",
+      "canon_notes": "Years ago she found a district that appears in one ledger and not its twin. Instead of reporting it, she re-checks it. Her job is the official truth; she is privately unable to leave one crack alone. Third corner of the paper triangle (Monitor–Halden–Veyla) — none of the three know they circle the same class of event.",
+      "witness_mass": 0.3,
+      "imperial_heat": 0.1,
+      "flags": ["paper_triangle", "arc_candidate"]
+    },
+    {
+      "id": "t2_cale",
+      "tier": 2,
+      "name": "Cale",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.3, "discordant": 0.1 },
+      "occupation": "instructor of declaration theory, Scribe training complex",
+      "home": { "island": "cradle", "settlement": "the_seat", "locale": "training_complex" },
+      "goal_stack": [
+        { "goal": "get_one_more_cohort_through_without_losing_anyone_to_draft_quotas", "urgency": 0.75 },
+        { "goal": "quietly_round_up_aptitude_scores_for_weak_students", "urgency": 0.7 }
+      ],
+      "relationships": [
+        { "agent": "t2_veyla", "kind": "old_colleagues_at_the_seat", "valence": 0.4 },
+        { "agent": "t2_brannic", "kind": "his_failed_students_become_brannics_crew", "valence": 0.2, "unspoken": true }
+      ],
+      "tells": ["chalk dust always on the same sleeve", "recites declaration forms under his breath like scales"],
+      "voice": "Patient teacher-cadence that never quite turns off. Praises by asking a harder question.",
+      "canon_notes": "ELARA TIE #1 — DELIBERATELY VAGUE, NEVER ELABORATED: she was in one of his cohorts. If asked, he says 'she asked good questions' and changes the subject. The director never expands this. His score-rounding is quiet fraud in the service of mercy — a collision waiting for an audit.",
+      "witness_mass": 0.35,
+      "imperial_heat": 0.15,
+      "flags": ["elara_tie_vague", "arc_candidate"]
+    },
+    {
+      "id": "t2_brannic",
+      "tier": 2,
+      "name": "Brannic",
+      "unnamed": false,
+      "faction": "orthodoxy_employed",
+      "sympathies": { "orthodoxy": 0.1, "discordant": 0.1 },
+      "occupation": "Anchor-Draft overseer, Citadel works",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "the_veil" },
+      "goal_stack": [
+        { "goal": "make_quota_without_losing_a_man_to_the_drift_this_season", "urgency": 0.8 },
+        { "goal": "keep_the_seat_from_noticing_how_he_makes_quota", "urgency": 0.6 }
+      ],
+      "relationships": [
+        { "agent": "t2_dovan", "kind": "conscript_he_watches_closest", "valence": 0.5, "unspoken": true },
+        { "agent": "t2_sela", "kind": "blind_eye_to_her_extra_meals", "valence": 0.4, "unspoken": true },
+        { "agent": "t2_halden", "kind": "maintains_his_building", "valence": 0.1 },
+        { "agent": "t2_cale", "kind": "receives_the_students_cale_couldnt_save", "valence": 0.2, "unspoken": true }
+      ],
+      "tells": ["counts his crew twice at shift-end", "keeps a jar of dried fruit he hands out on bad days without comment"],
+      "voice": "Foreman's economy — three words where five would do. Kindness delivered as logistics.",
+      "canon_notes": "Former conscript himself; The Seat considers that a feature, he carries it as something else. He counts the crew twice because he remembers being counted. Not a villain: the man between the quota and the men.",
+      "witness_mass": 0.4,
+      "imperial_heat": 0.1,
+      "flags": ["arc_candidate"]
+    },
+    {
+      "id": "t2_ilsa",
+      "tier": 2,
+      "name": "Ilsa",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": 0.0, "discordant": 0.2 },
+      "occupation": "keeper of the light and signal post, The Watch",
+      "home": { "island": "cradle", "settlement": "the_watch", "locale": "the_light" },
+      "goal_stack": [
+        { "goal": "keep_her_post_against_rotation_orders", "urgency": 0.7 },
+        { "goal": "log_every_hull_true", "urgency": 0.5 }
+      ],
+      "relationships": [
+        { "agent": "t2_nissa", "kind": "the_child_who_is_her_fifty_years_ago", "valence": 0.8, "unspoken": true }
+      ],
+      "tells": ["trims the wick before it needs it", "answers a beat late because she is listening to the water first"],
+      "voice": "Weathered calm. Talks about ships the way other people talk about family, and about family not at all.",
+      "canon_notes": "Longest-serving post-holder on the island. Officially too old; actually too attached — post-holders aren't supposed to become their posts, and she has. Keep the institutional reasoning out of the audience's view: they just see an old woman they want to keep her lighthouse.",
+      "witness_mass": 0.55,
+      "imperial_heat": 0.05,
+      "flags": ["arc_candidate"]
+    },
+    {
+      "id": "t2_junn",
+      "tier": 2,
+      "name": "Junn",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": -0.6, "discordant": 0.3 },
+      "occupation": "fisher, Farwatch crews",
+      "home": { "island": "cradle", "settlement": "farwatch", "locale": "quay" },
+      "goal_stack": [
+        { "goal": "organize_farwatch_crews_to_refuse_the_winter_mooring_fee", "urgency": 0.8 },
+        { "goal": "keep_his_own_crew_fed_meanwhile", "urgency": 0.7 }
+      ],
+      "relationships": [
+        { "agent": "t2_ilsa", "kind": "her_light_brings_his_crew_home", "valence": 0.5 }
+      ],
+      "tells": ["ties and unties the same knot while arguing", "won't eat until his crew has"],
+      "voice": "Loud in company, careful alone. Argues in concrete numbers — fees, catches, mouths — never in principles, though the principle is obvious.",
+      "canon_notes": "UNSTRUCTURED WEIGHT (canon concept, keep off-screen): genuine grievance with no thread to follow. Farwatch is building toward either a Weaver giving it structure or a sweep giving it an ending — a natural future authored-episode seed. THE SLOW FUSE #2. Director: escalate pressure gradually; do not resolve without Senthil.",
+      "witness_mass": 0.45,
+      "imperial_heat": 0.5,
+      "flags": ["slow_fuse", "episode_seed", "arc_candidate"]
+    },
+    {
+      "id": "t2_quenna",
+      "tier": 2,
+      "name": "Quenna",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": -0.3, "discordant": 0.2 },
+      "occupation": "granary keeper and harvest tally, Eastfield",
+      "home": { "island": "cradle", "settlement": "eastfield", "locale": "granary" },
+      "goal_stack": [
+        { "goal": "keep_the_second_ledger_unfound_through_assessment_season", "urgency": 0.85 },
+        { "goal": "get_eastfield_through_winter_on_the_real_numbers", "urgency": 0.7 }
+      ],
+      "relationships": [
+        { "agent": "t2_corvane", "kind": "his_schedule_reaches_eastfield_eventually", "valence": -0.5, "asymmetric_note": "she knows the date is coming; he doesn't know she exists" }
+      ],
+      "tells": ["chews one grain from every sack", "wears the tally as knotted string at her belt"],
+      "voice": "Farm-ledger blunt. Hospitality and suspicion served on the same plate.",
+      "canon_notes": "Two ledgers — real yields and quota yields — every farm community's quiet crime. The knotted-string tally is textile record-keeping (canon-flavored, no jargon needed). Her countdown to Corvane's visit is a ready-made tension arc the shimmer system can foreshadow.",
+      "witness_mass": 0.4,
+      "imperial_heat": 0.3,
+      "flags": ["arc_candidate", "collision_scheduled"]
+    },
+    {
+      "id": "t2_essa",
+      "tier": 2,
+      "name": "Essa",
+      "unnamed": false,
+      "faction": "neutral",
+      "sympathies": { "orthodoxy": -0.2, "discordant": 0.0 },
+      "occupation": "widow, keeps a house and garden on the old lane, North Hold",
+      "home": { "island": "cradle", "settlement": "north_hold", "locale": "the_old_lane" },
+      "goal_stack": [
+        { "goal": "fight_the_reclassification_of_her_lanes_designation", "urgency": 0.6 },
+        { "goal": "keep_the_garden_through_the_season", "urgency": 0.4 }
+      ],
+      "relationships": [],
+      "tells": ["sets out a second cup and drinks only from her own", "talks to her plants as if they answer slowly"],
+      "voice": "Polite iron. The kind of old neighbor who remembers everything and volunteers nothing.",
+      "canon_notes": "ELARA TIE #2 — THE VAGUE ONE, NEVER CONFIRMED: an old neighbor from the lane where Elara grew up. The second cup is a habit she'd deny means anything. The director NEVER confirms the connection; long-term viewers get to wonder. Her actual sim life (the lane reclassification fight) is entirely her own and small-stakes by design.",
+      "witness_mass": 0.25,
+      "imperial_heat": 0.05,
+      "flags": ["elara_tie_vague"]
+    },
+    {
+      "id": "t2_ferryman",
+      "tier": 2,
+      "name": null,
+      "unnamed": true,
+      "descriptor": "the Ferryman",
+      "faction": "unnamed_margins",
+      "sympathies": { "orthodoxy": 0.0, "discordant": 0.0 },
+      "occupation": "poles the crossing at Span",
+      "home": { "island": "cradle", "settlement": "span", "locale": "the_crossing" },
+      "goal_stack": [
+        { "goal": "maintain_the_crossing", "urgency": 0.5, "note": "deliberately unparseable — the crossing is what he still is" }
+      ],
+      "relationships": [],
+      "tells": ["greets regulars by their boat rather than their face", "at dusk, the edges of things near him look briefly uncertain"],
+      "voice": "Speaks rarely, correctly, without names — his own or anyone's. Not sad in speech; the sadness is in what's missing around the speech.",
+      "canon_notes": "UN-NAMED (canon: Amnesiac Colonies): had a name; it went when his home shore was reclassified and the records consolidated away. RENDERING: functional descriptor only, no name field ever populated. Viewers asking 'why doesn't he have a name?' IS the lore delivery — no one in-world answers it. The dusk-shimmer tell is the liminal-zone canon made visible at character scale. Director: he is not a mystery to solve; he is an exhibit of what erasure does. Handle gently.",
+      "witness_mass": 0.1,
+      "imperial_heat": 0.0,
+      "flags": ["unnamed", "world_truth_exhibit", "handle_gently"]
+    },
+    {
+      "id": "t2_fenn",
+      "tier": 2,
+      "name": "Fenn",
+      "unnamed": false,
+      "faction": "free_navigator_adjacent",
+      "sympathies": { "orthodoxy": -0.3, "discordant": 0.2 },
+      "occupation": "chandler, harbourfront — the shop below Tess's loft",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "harbourfront" },
+      "goal_stack": [
+        { "goal": "stay_small_keep_refusing_the_jobs_that_pay_too_well", "urgency": 0.7 },
+        { "goal": "keep_the_shop_ordinary_in_every_record", "urgency": 0.6 }
+      ],
+      "relationships": [
+        { "agent": "t2_tess", "kind": "tenant_above_and_the_knock_he_is_waiting_for_without_knowing_it", "valence": 0.5, "unspoken": true },
+        { "agent": "t2_nissa", "kind": "his_delivery_runner", "valence": 0.6 }
+      ],
+      "tells": ["tests every rope across his knuckles", "writes nothing down — points instead"],
+      "voice": "Shopkeeper-friendly with a door in it that closes exactly when questions get specific.",
+      "canon_notes": "KAELEN TIE — DELIBERATELY VAGUE: 'retired' from brokering; keeps a carved float on a shelf he'd deny was payment from an old run. When Tess finally knocks, his two goals collide — the refusal habit vs. the door he can't not open. That collision is a director set-piece waiting; do not trigger without Senthil.",
+      "witness_mass": 0.4,
+      "imperial_heat": 0.2,
+      "flags": ["kaelen_tie_vague", "set_piece_pending"]
+    },
+    {
+      "id": "t2_orin_wall",
+      "tier": 2,
+      "name": "Orin",
+      "unnamed": false,
+      "was_unnamed": true,
+      "faction": "unnamed_margins",
+      "sympathies": { "orthodoxy": 0.0, "discordant": 0.0 },
+      "occupation": "sits at the base of the outer district wall; keeps present the way the Un-Named keep present",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "outer_district_wall" },
+      "goal_stack": [
+        { "goal": "keep_the_name", "urgency": 0.6, "note": "someone said it back to him. holding onto it is now a daily labor, and worth it" }
+      ],
+      "relationships": [],
+      "tells": [
+        "runs his fingers in a small repeating pattern against the stone",
+        "his edges are slightly softer than the people who walk past him — but firmer on mornings someone greets him by name",
+        "answers to Orin a half-beat slow, like checking the name still fits"
+      ],
+      "voice": "Few words, quiet, certain about the one thing he is certain about. When he says his name it is the clearest word in his sentence.",
+      "canon_notes": "CANON (Episode 1, Scene 3): the Un-Named man whose name Elara asked and spoke back — the bookend gesture planted for the Season 3 finale. STRICTEST HANDLING IN THE CAST: ambient presence only; no scenes, no arcs, no dialogue beyond a returned greeting; his condition neither worsens nor resolves in generated content. He is held ground — the payoff belongs to the authored series. His edge-firmness may respond to being greeted (canon: identity is partly witnessed) but only as rendering, never as plot. Like the Ferryman he is an exhibit, not a mystery — but unlike the Ferryman, he is an exhibit of the way back.",
+      "witness_mass": 0.15,
+      "imperial_heat": 0.0,
+      "flags": ["canon_anchor", "season3_bookend", "handle_gently", "ambient_only", "director_locked"]
+    },
+    {
+      "id": "t1_elara",
+      "tier": 1,
+      "name": "Elara",
+      "unnamed": false,
+      "faction": "none_travelling",
+      "occupation": "Foundation Scribe (departed The Cradle)",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "outer_district_wall" },
+      "goal_stack": [
+        { "goal": "reach_saltmere", "urgency": 0.7 },
+        { "goal": "be_useful_to_whoever_is_in_front_of_her", "urgency": 0.8 }
+      ],
+      "tells": [
+        "talks longer with strangers than with her own crew",
+        "goes quiet at the moments that are supposed to be funny, jokes at the serious ones",
+        "checks the same small wrapped thing in her bag is where it was, then doesn't mention it"
+      ],
+      "witness_mass": 0.5,
+      "imperial_heat": 0.35,
+      "flags": ["main_cast", "episode_law"]
+    },
+    {
+      "id": "t1_zen",
+      "tier": 1,
+      "name": "Zen",
+      "unnamed": false,
+      "faction": "none_travelling",
+      "occupation": "salvage trader — two years of Scribe school, left before declaration training",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "section_twelve" },
+      "goal_stack": [
+        { "goal": "reach_saltmere_with_the_others", "urgency": 0.6 },
+        { "goal": "keep_the_journal_current", "urgency": 0.5 }
+      ],
+      "tells": [
+        "writes in the air with one finger when stressed",
+        "handwriting gets more precise the worse things are",
+        "steps back from the center of a scene that isn't his, and watches it properly"
+      ],
+      "witness_mass": 0.4,
+      "imperial_heat": 0.3,
+      "flags": ["main_cast", "episode_law"]
+    },
+    {
+      "id": "t1_kaelen",
+      "tier": 1,
+      "name": "Kaelen",
+      "unnamed": false,
+      "faction": "free_navigator",
+      "occupation": "skiff captain, cargo unexamined",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "outer_docks" },
+      "goal_stack": [
+        { "goal": "run_the_route_get_paid_stay_unrecorded", "urgency": 0.7 },
+        { "goal": "keep_the_passengers_out_of_trouble_he_would_deny_this_one", "urgency": 0.6 }
+      ],
+      "tells": [
+        "appears asleep. hand moves toward the knife before his eyes open",
+        "shares food without ceremony, eats unidentified things from the hold",
+        "tracks people without looking like he's tracking them"
+      ],
+      "witness_mass": 0.1,
+      "imperial_heat": 0.05,
+      "flags": ["main_cast", "episode_law", "no_narrative_footprint"]
+    },
+    {
+      "id": "t1_owl",
+      "tier": 1,
+      "name": "the Owl",
+      "unnamed": false,
+      "faction": "none_travelling",
+      "occupation": "companion — rabbit-sized, membranous wings, silent in flight",
+      "home": { "island": "cradle", "settlement": "the_gate", "locale": "outer_district_wall" },
+      "goal_stack": [],
+      "tells": [
+        "one quiet click when it has decided something",
+        "lifts from Elara's wrist without explanation and circles — no sound in flight",
+        "watches things that are not visibly there, without fear"
+      ],
+      "witness_mass": 0.3,
+      "imperial_heat": 0.1,
+      "flags": ["main_cast", "companion", "no_thoughts_by_design"]
+    },
+    {
+      "id": "t1_daughter",
+      "tier": 1,
+      "name": null,
+      "unnamed": true,
+      "descriptor": "the Daughter",
+      "faction": "none_travelling",
+      "occupation": "joins at Saltwatch (end of Episode 2)",
+      "home": { "island": "saltwatch", "settlement": "saltwatch", "locale": "dock" },
+      "active_from": "ep2_end",
+      "goal_stack": [
+        { "goal": "prove_the_inherited_knowledge_was_worth_something", "urgency": 0.8 },
+        { "goal": "find_out_what_her_thinking_does_when_tested", "urgency": 0.6 }
+      ],
+      "tells": [
+        "makes quiet lists out loud that nobody asked for",
+        "measures distances with her fingers, an old drafting habit",
+        "goes very still when thinking hard — spine straight, knees up, eyes unfocused"
+      ],
+      "witness_mass": 0.3,
+      "imperial_heat": 0.25,
+      "flags": ["main_cast", "episode_law", "unnamed", "joins_mid_season"]
+    }
+  ]
+}

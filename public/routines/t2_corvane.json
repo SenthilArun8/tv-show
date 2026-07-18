@@ -1,0 +1,59 @@
+{
+  "agent": "t2_corvane",
+  "week": [
+    {
+      "day": "d1",
+      "t": "09:00",
+      "do": "assessment rounds — harbourfront commercial rows",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_fenn",
+        "t2_sela"
+      ]
+    },
+    {
+      "day": "d2",
+      "t": "09:00",
+      "do": "assessment rounds — the Veil residential",
+      "at": "the_gate/the_veil"
+    },
+    {
+      "day": "d3",
+      "t": "09:00",
+      "do": "rides out to the farm settlements per the published schedule",
+      "at": "eastfield/granary",
+      "rotation": [
+        "eastfield",
+        "southmere",
+        "upreach",
+        "north_hold"
+      ],
+      "copresent_when_eastfield": [
+        "t2_quenna"
+      ]
+    },
+    {
+      "day": "d4",
+      "t": "14:00",
+      "do": "files the week's valuations at The Seat, dines alone at the good inn",
+      "at": "the_seat/assessor_lodgings"
+    },
+    {
+      "day": "d5",
+      "t": "09:00",
+      "do": "appeals morning — hears objections, sustains none politely",
+      "at": "the_seat/records_hall",
+      "copresent": [
+        "t2_veyla"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±10min",
+    "skip_chance": 0.02,
+    "variant_pool": [
+      "raps a doorframe in passing, files the sound away",
+      "declines a chair"
+    ]
+  }
+}

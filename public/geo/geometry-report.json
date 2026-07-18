@@ -1,0 +1,17 @@
+[
+  {
+    "island": "Cradle",
+    "fid": 1,
+    "reason": "self-intersecting ring (turf.booleanValid === false)",
+    "partsBefore": 2,
+    "partsAfter": 2,
+    "note": "repaired geometry is still ~5,509,504 km² — an order of magnitude larger than any sibling island. This reads as more than a simple self-intersection; the source ring likely fuses two unrelated traces (see docs/export-pipeline.md). Shipped anyway so the app doesn't break, but this needs a human look, not an auto-fix."
+  },
+  {
+    "island": "Fold",
+    "fid": 20,
+    "reason": "self-intersecting ring (turf.booleanValid === false)",
+    "partsBefore": 2,
+    "partsAfter": 1
+  }
+]

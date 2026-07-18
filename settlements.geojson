@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "settlements",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "name": "The Gate", "type": "major", "known_for": "Main port and administrative entry; where all arrivals are recorded; Elara's home city" }, "geometry": { "type": "Point", "coordinates": [ -126.670516198074765, 11.316197704474378 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "name": "The Seat", "type": "institutional", "known_for": "Foundation Scribe training complex; the institutional heart of the Orthodoxy on The Cradle" }, "geometry": { "type": "Point", "coordinates": [ -118.15163516678281, 14.727816663905017 ] } },
+{ "type": "Feature", "properties": { "fid": 3, "name": "Span", "type": "minor", "known_for": "Named for the tube-bridge spans crossing the valley above it; waypoint town" }, "geometry": { "type": "Point", "coordinates": [ -120.871984554697505, 15.296247879290117 ] } },
+{ "type": "Feature", "properties": { "fid": 4, "name": "Upreach", "type": "minor", "known_for": "Upper approach to The Seat; supply and service town for the training complex" }, "geometry": { "type": "Point", "coordinates": [ -117.206710548999681, 17.828350566005923 ] } },
+{ "type": "Feature", "properties": { "fid": 5, "name": "Southmere", "type": "major", "known_for": "Oldest settlement on the island; agricultural and fishing; pre-dates Imperial record-keeping" }, "geometry": { "type": "Point", "coordinates": [ -113.886227964781767, 9.070532917702579 ] } },
+{ "type": "Feature", "properties": { "fid": 6, "name": "North Hold", "type": "minor", "known_for": "Isolated fishing community; older than the Empire's formal presence on the north coast" }, "geometry": { "type": "Point", "coordinates": [ -117.85890277184734, 26.793076640334032 ] } },
+{ "type": "Feature", "properties": { "fid": 7, "name": "Farwatch", "type": "minor", "known_for": "Harder to reach than North Hold; the community that gets mentioned in reports but rarely visited" }, "geometry": { "type": "Point", "coordinates": [ -100.759788883321647, 18.905970273423293 ] } },
+{ "type": "Feature", "properties": { "fid": 8, "name": "The Watch", "type": "institutional", "known_for": "Monitoring station; lighthouse function; small permanent crew" }, "geometry": { "type": "Point", "coordinates": [ -99.553800324502916, 18.704207928982093 ] } },
+{ "type": "Feature", "properties": { "fid": 9, "name": "Eastfield", "type": "minor", "known_for": "Farming settlement on the gentler southeast slope" }, "geometry": { "type": "Point", "coordinates": [ -106.227793753383111, 13.153559802742206 ] } },
+{ "type": "Feature", "properties": { "fid": 10, "name": "The Reach", "type": "major", "known_for": "full machinery of Imperial administration: vessel registries, departure logs, assignment offices, Scribe dispatch records, enforcement coordination" }, "geometry": { "type": "Point", "coordinates": [ -103.888329700333387, 10.792025334097668 ] } }
+]
+}

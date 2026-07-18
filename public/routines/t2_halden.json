@@ -1,0 +1,47 @@
+{
+  "agent": "t2_halden",
+  "week": [
+    {
+      "day": "*",
+      "t": "08:15",
+      "do": "waters the herb boxes on the office sill before the first order of the day",
+      "at": "the_gate/citadel",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "10:00",
+      "do": "correspondence and scheduling. reads standing orders aloud before signing",
+      "at": "the_gate/citadel"
+    },
+    {
+      "day": "d2",
+      "t": "14:00",
+      "do": "requests records for the open file. reads them at the long table",
+      "at": "the_seat/records_hall",
+      "copresent": [
+        "t2_veyla"
+      ]
+    },
+    {
+      "day": "d5",
+      "t": "09:00",
+      "do": "walks the detail's route in advance, alone, noting doors",
+      "at": "the_gate/the_veil"
+    },
+    {
+      "day": "d5",
+      "t": "16:00",
+      "do": "signs the week's sweep schedule. gives a colleague a cutting on the way out",
+      "at": "the_gate/citadel"
+    }
+  ],
+  "jitter": {
+    "time": "±10min",
+    "skip_chance": 0.02,
+    "variant_pool": [
+      "mentions the niece's marks to someone who didn't ask",
+      "straightens a corridor notice nobody else had noticed was crooked"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "agent": "t2_dovan",
+  "week": [
+    {
+      "day": "*",
+      "t": "06:30",
+      "do": "reports to the Citadel works, touches the doorframe twice going in",
+      "at": "the_gate/citadel",
+      "copresent": [
+        "t2_brannic"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "12:00",
+      "do": "eats at his mother's counter with the crew, says the work is fine",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_sela"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "18:30",
+      "do": "walks the sea wall the long way home before the Veil",
+      "at": "the_gate/the_veil",
+      "state": "idle"
+    },
+    {
+      "day": "d3",
+      "t": "19:00",
+      "do": "his mother brings the pot; he eats what he is given and lets her look at him",
+      "at": "the_gate/the_veil",
+      "copresent": [
+        "t2_sela"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±20min",
+    "skip_chance": 0.06,
+    "variant_pool": [
+      "stops at the same cracked flagstone without knowing why",
+      "counts the term on his fingers, loses the count, starts over"
+    ]
+  }
+}

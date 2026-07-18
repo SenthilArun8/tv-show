@@ -1,0 +1,17 @@
+{
+  "$comment": "Round 6: the 'records assistance' fixture (lower Veil sweep) is deliberately NOT included yet — it contradicts evt_veil_sweep_w1, which hasn't been baked as a real event. Add it once that sweep actually airs. The Farwatch fee notice is included now (Junn's agitation is already real character data even with no scene baked yet); the granary bulletin is uncontradicted by design and always active.",
+  "bulletins": [
+    {
+      "id": "bltn_fixture_02",
+      "headline": "Harbour Improvements Programme, Farwatch",
+      "body": "A seasonal contribution schedule for mooring maintenance takes effect at Farwatch with the winter tide. The programme reflects the Registry's continued investment in working harbours. Early remittance is encouraged and appreciated.",
+      "contradicts": ["evt_farwatch_fee_notice_w1"]
+    },
+    {
+      "id": "bltn_fixture_03",
+      "headline": "Granary Accounting Season Opens",
+      "body": "Definition assessors will attend the eastern settlements in the coming weeks to certify stores ahead of winter. Keepers are advised that accurate tallies protect the community's allocation. Certification is swift for well-kept books.",
+      "contradicts": []
+    }
+  ]
+}

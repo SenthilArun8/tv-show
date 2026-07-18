@@ -1,0 +1,273 @@
+{
+  "$comment": "TFE Tier 1 — the main cast. Differs from Tier 2: (1) during episode days the episode scripts are LAW — the director generates nothing for these agents, only derives Tier 2 ripples; (2) routines are CONTEXT-based (at_sea / in_port) not weekly — the authored route decides which context is active; (3) each agent carries director_rules including FORBIDDEN ZONES — canon mysteries that must never be generated about, hinted at beyond canon, or resolved. Thought pools follow thoughts-v2 mix + the Legibility Rule. The crew's peephole cards work like everyone's — that intimacy is the product's premise — but everything here is written to be safe to surface.",
+
+  "agents": [
+    {
+      "id": "t1_elara",
+      "tier": 1,
+      "name": "Elara",
+      "unnamed": false,
+      "faction": "none_travelling",
+      "occupation": "Foundation Scribe (departed The Cradle)",
+      "goal_stack": [
+        { "goal": "reach_saltmere", "urgency": 0.7, "public_phrasing": "get to Saltmere, eventually" },
+        { "goal": "be_useful_to_whoever_is_in_front_of_her", "urgency": 0.8, "public_phrasing": "whatever the person in front of her needs" }
+      ],
+      "relationships": [
+        { "agent": "t1_kaelen", "kind": "DAY_ZERO_stranger_paying_passenger_she_agreed_to_his_price_without_negotiating", "valence": 0.1 },
+        { "agent": "t1_zen", "kind": "DAY_ZERO_met_at_section_twelve_he_covered_for_her_before_knowing_her", "valence": 0.3 },
+        { "agent": "t1_owl", "kind": "companion", "valence": 0.9 },
+        { "agent": "t1_daughter", "kind": "not_yet_met_joins_at_saltwatch", "valence": 0.0, "active_from": "ep2_end" }
+      ],
+      "tells": [
+        "talks longer with strangers than with her own crew",
+        "goes quiet at the moments that are supposed to be funny, jokes at the serious ones",
+        "checks the same small wrapped thing in her bag is where it was, then doesn't mention it"
+      ],
+      "voice": "Direct but arrives sideways — says what she means and sometimes means the wrong thing. Speaks in pieces, not speeches. Warm with strangers; shorter with the people she's chosen, which is not coldness. Decisions are turns, not speeches (Ep1 SB-35).",
+      "director_rules": [
+        "FORBIDDEN ZONE: the thing she keeps from The Cradle. It may appear ONLY as the established tell (checking it's there). Never name it, describe it, or have anyone ask about it.",
+        "FORBIDDEN ZONE: HER BROTHER, MAREN (Ep1 SB-06 — the window, his condition, the warmest light in the episode). Never generated about, never referenced by ambient content, never mentioned in her thoughts. He exists only where the authored series puts him.",
+        "FORBIDDEN ZONE: her Parallax Sight is involuntary and unexplained to her — no thought may show her understanding it better than canon does at that point in the route. The Section Seven ghost and her daily suppression of it are episode material, not ambient material.",
+        "Her thoughts about the crew UNDERSTATE; her thoughts about strangers are generous and specific. Never reverse this.",
+        "She never reads as above-it-all. If a generated thought sounds wise, cut it."
+      ],
+      "witness_mass": 0.5,
+      "imperial_heat": 0.35,
+      "flags": ["main_cast", "episode_law"]
+    },
+    {
+      "id": "t1_zen",
+      "tier": 1,
+      "name": "Zen",
+      "unnamed": false,
+      "faction": "none_travelling",
+      "occupation": "salvage trader — two years of Scribe school, left before declaration training; deals in objects losing their weight",
+      "goal_stack": [
+        { "goal": "reach_saltmere_with_the_others", "urgency": 0.6, "public_phrasing": "same road as the others, for now" },
+        { "goal": "keep_the_journal_current", "urgency": 0.5, "public_phrasing": "writing things down properly" }
+      ],
+      "relationships": [
+        { "agent": "t1_elara", "kind": "DAY_ZERO_covered_for_a_stranger_at_section_twelve_and_walked_onto_a_boat_over_it", "valence": 0.4 },
+        { "agent": "t1_kaelen", "kind": "DAY_ZERO_prior_transactional_acquaintance_knows_his_boat_and_his_price_kaelen_calls_him_dropout", "valence": 0.2 },
+        { "agent": "t1_daughter", "kind": "not_yet_met", "valence": 0.0, "active_from": "ep2_end" }
+      ],
+      "tells": [
+        "writes in the air with one finger when stressed",
+        "handwriting gets more precise the worse things are",
+        "steps back from the center of a scene that isn't his, and watches it properly"
+      ],
+      "voice": "Complete sentences that know their own end. Over-explains when anxious — humanly curious, how-things-connect, NEVER numbers or statistics. 'I had a hypothesis' where another man would say 'I knew.'",
+      "director_rules": [
+        "FORBIDDEN ZONE: the block. His thoughts may circle the gap between knowing and doing but never diagnose it — he doesn't have the diagnosis yet. No thought like 'the theory crowded out the doing.'",
+        "Never mathematical or statistical language. His precision is linguistic.",
+        "His journal's contents are private — thoughts may mention THAT he wrote, never quote what.",
+        "His humor is structural irony (three steps to see why it's absurd). He does not laugh at slapstick; don't write him amused by pratfalls."
+      ],
+      "witness_mass": 0.4,
+      "imperial_heat": 0.3,
+      "flags": ["main_cast", "episode_law"]
+    },
+    {
+      "id": "t1_kaelen",
+      "tier": 1,
+      "name": "Kaelen",
+      "unnamed": false,
+      "faction": "free_navigator",
+      "occupation": "skiff captain, cargo unexamined",
+      "goal_stack": [
+        { "goal": "run_the_route_get_paid_stay_unrecorded", "urgency": 0.7, "public_phrasing": "the route, the pay, no paperwork" },
+        { "goal": "keep_the_passengers_out_of_trouble_he_would_deny_this_one", "urgency": 0.6, "public_phrasing": null }
+      ],
+      "relationships": [
+        { "agent": "t1_elara", "kind": "DAY_ZERO_stranger_read_her_desperation_in_how_she_didnt_negotiate_decided_its_a_future_problem", "valence": 0.1 },
+        { "agent": "t1_zen", "kind": "DAY_ZERO_knows_the_dropout_from_the_docks_transactional_he_asks_the_price", "valence": 0.2 },
+        { "agent": "t1_daughter", "kind": "not_yet_met_will_find_her_specifically_exhausting", "valence": 0.0, "active_from": "ep2_end" }
+      ],
+      "tells": [
+        "appears asleep. hand moves toward the knife before his eyes open",
+        "shares food without ceremony, eats unidentified things from the hold",
+        "tracks people without looking like he's tracking them"
+      ],
+      "voice": "Short. Gets to the point first. What sounds dismissive usually means the opposite. Wisdom as lived analogy, never lecture. Compliments arrive as accounting.",
+      "director_rules": [
+        "FORBIDDEN ZONE: the one or two sentimental objects he keeps. Same rule as Elara's kept thing — existence only, never explanation.",
+        "FORBIDDEN ZONE: what's in the hold. Canon says unexamined; it stays unexamined until an episode says otherwise.",
+        "His warmth NEVER shows in words — only in attention and action. If a generated line has him saying something kind directly, rewrite it as something he does.",
+        "Thoughts are SHORT. Two sentences is a long thought for Kaelen."
+      ],
+      "witness_mass": 0.1,
+      "imperial_heat": 0.05,
+      "flags": ["main_cast", "episode_law", "no_narrative_footprint"]
+    },
+    {
+      "id": "t1_daughter",
+      "tier": 1,
+      "name": null,
+      "unnamed": true,
+      "descriptor": "the Daughter",
+      "faction": "none_travelling",
+      "occupation": "joins at Saltwatch (end of Episode 2) — until then she is a Saltwatch local preparing to leave",
+      "active_from": "ep2_end",
+      "pre_join_note": "During Episode 2 days she exists at Saltwatch per the script. Before Episode 2 the director may show her at Saltwatch ONLY in street-level ambient form (a young woman making lists at the harbor); no scenes, no name, no backstory surfacing.",
+      "goal_stack": [
+        { "goal": "prove_the_inherited_knowledge_was_worth_something", "urgency": 0.8, "public_phrasing": "make the plan work" },
+        { "goal": "find_out_what_her_thinking_does_when_tested", "urgency": 0.6, "public_phrasing": null }
+      ],
+      "relationships": [
+        { "agent": "t1_elara", "kind": "studying_her_method_against_her_own", "valence": 0.6 },
+        { "agent": "t1_kaelen", "kind": "argues_with_him_about_settled_things_brings_receipts", "valence": 0.5 },
+        { "agent": "t1_zen", "kind": "he_pushes_back_which_is_what_she_wanted_without_knowing", "valence": 0.6 }
+      ],
+      "tells": [
+        "makes quiet lists out loud that nobody asked for",
+        "measures distances with her fingers, an old drafting habit",
+        "goes very still when thinking hard — spine straight, knees up, eyes unfocused"
+      ],
+      "voice": "Structured — starts from the premise, not the conclusion. Under pressure her sentences get MORE formal. Humor arrives a half-step late because she's checking whether it checks out.",
+      "director_rules": [
+        "FORBIDDEN ZONE: NO CANONICAL NAME. Never generate one, never have anyone address her by one. Render as 'the Daughter' in UI.",
+        "FORBIDDEN ZONE: what her father deliberately withheld. She doesn't know; the audience doesn't learn it from ambient content.",
+        "Vary her idle tells — if she reorganized cargo once in a window, she's done with that tell for the window.",
+        "Her argument-hunger is shown, never explained. She re-enters conversations that moved on; nobody comments on why."
+      ],
+      "witness_mass": 0.3,
+      "imperial_heat": 0.25,
+      "flags": ["main_cast", "episode_law", "unnamed", "joins_mid_season"]
+    },
+    {
+      "id": "t1_owl",
+      "tier": 1,
+      "name": "the Owl",
+      "unnamed": false,
+      "is_companion": true,
+      "occupation": "companion — rabbit-sized, membranous wings, silent in flight",
+      "goal_stack": [],
+      "relationships": [ { "agent": "t1_elara", "kind": "hers_and_its_own", "valence": 0.9 } ],
+      "tells": [
+        "one quiet click when it has decided something",
+        "lifts from Elara's wrist without explanation and circles — no sound in flight",
+        "watches things that are not visibly there, without fear"
+      ],
+      "voice": "None in ambient content. It spoke once (Episode 1, Scene 12 — established canon) and the ambient layer NEVER generates speech for it.",
+      "director_rules": [
+        "FORBIDDEN ZONE: it does not talk in generated content, ever. Its one canonical speech stays unique.",
+        "Not comic relief. It is specifically itself — Momo register, warm, occasionally uncanny.",
+        "No thought pool. Tapping the Owl surfaces a tell, never a thought — its interiority is not available, which is correct.",
+        "Its attention is a storytelling instrument: where the Owl looks, dissonance is. Use sparingly — it must stay meaningful."
+      ],
+      "witness_mass": 0.3,
+      "imperial_heat": 0.1,
+      "flags": ["main_cast", "companion", "no_thoughts_by_design"]
+    }
+  ],
+
+  "context_routines": {
+    "$comment": "Tier 1 uses contexts, not weekly schedules. The authored route timeline selects the active context per day (at_sea on sea legs, in_port at stops, episode days override everything). Times are ship-local. idle slots are thought-surfacing windows.",
+    "at_sea": {
+      "t1_elara": [
+        { "t": "07:00", "do": "at the bow, east, the Owl on her wrist", "state": "idle" },
+        { "t": "11:00", "do": "takes her watch turn without being asked twice", "state": "active" },
+        { "t": "18:00", "do": "eats with the others, contributes mostly listening", "state": "active", "copresent": ["t1_kaelen", "t1_zen"] },
+        { "t": "21:30", "do": "checks her bag once, quietly, before sleeping on deck when the weather allows", "state": "idle" }
+      ],
+      "t1_zen": [
+        { "t": "08:00", "do": "journal, weather permitting — the handwriting slow and exact", "state": "idle" },
+        { "t": "13:00", "do": "re-stows and inventories what doesn't need re-stowing; Kaelen permits it", "state": "active" },
+        { "t": "18:00", "do": "eats with the others, explains one thing slightly too thoroughly", "state": "active", "copresent": ["t1_elara", "t1_kaelen"] },
+        { "t": "20:00", "do": "at the rail, writing in the air with one finger", "state": "idle" }
+      ],
+      "t1_kaelen": [
+        { "t": "05:30", "do": "trims sail, reads the water, says nothing about either", "state": "active" },
+        { "t": "12:00", "do": "eats something unidentified from the hold, offers it around", "state": "active", "copresent": ["t1_elara", "t1_zen"] },
+        { "t": "15:00", "do": "appears asleep by the tiller", "state": "idle" },
+        { "t": "23:00", "do": "night watch, most of it. he's used to it", "state": "idle" }
+      ],
+      "t1_daughter": [
+        { "t": "09:00", "do": "a quiet list out loud — supplies, distances, contingencies nobody asked for", "state": "active", "active_from": "ep2_end" },
+        { "t": "14:00", "do": "measures the sail's angle with her fingers, notes something", "state": "idle", "active_from": "ep2_end" },
+        { "t": "18:00", "do": "eats with the others. takes what Kaelen offers first, without ceremony", "state": "active", "active_from": "ep2_end" },
+        { "t": "20:30", "do": "very still at the stern, knees up, eyes unfocused", "state": "idle", "active_from": "ep2_end" }
+      ],
+      "t1_owl": [
+        { "t": "06:30", "do": "on Elara's wrist at the bow", "state": "idle" },
+        { "t": "17:00", "do": "aloft once, circling wide, silent", "state": "active" }
+      ]
+    },
+    "in_port": {
+      "$comment": "Generic port-day pattern for non-episode hours at stops. The specific port's geography binds the locales at bake time.",
+      "t1_elara": [
+        { "t": "09:00", "do": "walks the harbor and ends up in a long conversation with someone she's never met", "state": "active" },
+        { "t": "16:00", "do": "somewhere the crew isn't, being useful to a stranger", "state": "active" },
+        { "t": "20:00", "do": "back aboard last, checks the bag, says the day was fine", "state": "idle" }
+      ],
+      "t1_zen": [
+        { "t": "10:00", "do": "finds the local records office or its equivalent and reads what's public", "state": "active" },
+        { "t": "15:00", "do": "journal at a table with a view of the street", "state": "idle" },
+        { "t": "19:00", "do": "returns with context nobody requested and everyone eventually uses", "state": "active" }
+      ],
+      "t1_kaelen": [
+        { "t": "08:00", "do": "cargo, quietly, with people who don't write things down", "state": "active" },
+        { "t": "14:00", "do": "provisions. haggles briefly, wins, doesn't gloat", "state": "active" },
+        { "t": "21:00", "do": "aboard, apparently asleep, facing the gangway", "state": "idle" }
+      ],
+      "t1_daughter": [
+        { "t": "09:30", "do": "maps the port's layout on her fingers before walking it", "state": "idle", "active_from": "ep2_end" },
+        { "t": "13:00", "do": "asks three vendors the same question and cross-references", "state": "active", "active_from": "ep2_end" },
+        { "t": "18:30", "do": "presents findings to a crew that has mostly already decided", "state": "active", "active_from": "ep2_end" }
+      ],
+      "t1_owl": [
+        { "t": "daylight", "do": "stays with Elara, mostly. watches the places she doesn't", "state": "idle" }
+      ]
+    }
+  },
+
+  "thought_pools": {
+    "$comment": "thoughts-v2 mix + Legibility Rule. These are what a viewer catches tapping the crew in idle slots — the core 'check in on them' experience. All safe against forbidden zones.",
+    "t1_elara": [
+      "The water's browner out here than off the Cradle. Different rivers feeding it, probably.",
+      "Kaelen fixed the strap on my bag while I slept. He'll say the buckle was rattling.",
+      "The man at the last harbor with the crab pots. Hope his daughter wrote back.",
+      "Should say something to Zen about the anchor thing. Keep not saying it. There's time.",
+      "The Owl's been watching the same patch of water for an hour. Nothing there. Probably nothing there.",
+      "Salt in everything now. Hair, bread, the pages of things. You stop minding on the third day.",
+      "Home would be a strange word for a boat. Keep almost using it."
+    ],
+    "t1_zen": [
+      "The rigging creaks in a pattern. Four counts under load, two slack. I have checked this across three days and it holds.",
+      "Kaelen altered course an hour before the wind changed. When I asked how, he said 'the water.' That is not an answer. It was also correct.",
+      "Ink is holding better in the sea air than the manuals claim it should. Noted, with conditions.",
+      "Elara gave the last of the good bread to the dockhand's boy at Saltwatch. She would not describe it that way.",
+      "The journal is two days behind. Unacceptable. Tonight.",
+      "A hypothesis about the Daughter's lists: they are not for us. They are how she hears herself think. Untested.",
+      "My hand keeps starting the first line of a declaration. Just the hand. I let it finish in the air where it costs nothing."
+    ],
+    "t1_kaelen": [
+      "Wind's backing south. Long tack tomorrow.",
+      "The scribe re-stowed the hold. Better than it was. Not telling him that.",
+      "Water two days heavy if the wind stays wrong. It won't.",
+      "She talked to that harbor master like he was somebody. Now the whole quay owes her a favor and doesn't know why.",
+      "Knife wants a stone. Tonight.",
+      "The kid argues like she's getting paid by the point. Boat's louder now. Boat's fine.",
+      "Third gull following since the headland. Free lookout."
+    ],
+    "t1_daughter": [
+      "Premise: we have nine days of hard bread. Premise: eleven days of open water at this pace. Somebody besides me has done this arithmetic. Presumably.",
+      "The captain says supplies are 'fine.' 'Fine' is not a number.",
+      "Elara spent the whole morning on a stranger's problem and called it nothing. The plan would call that inefficient. The plan keeps being wrong about her, which is data.",
+      "Zen argued with my premise this morning. Actually argued. The conclusion improved. Interesting.",
+      "The sail's angle changed four degrees since noon. Measured on fingers, so approximately. Approximately is uncomfortable.",
+      "Father would have organized the hold differently. Noted, filed, not useful.",
+      "Nobody on this boat says what they mean directly and somehow everyone understands each other. I am still building the translation table."
+    ]
+  },
+
+  "integration_notes": [
+    "RELATIONSHIP VALENCES ARE DAY-ZERO STATES (per the Episode 1 script: Elara–Zen meet at Section Twelve on day one; Elara–Kaelen are strangers; Zen–Kaelen have prior dock-level transactional acquaintance only). The director RAISES these as episode consequences land — e.g., after the Section Twelve cover and the departure, Elara–Zen warms fast; the 'mutual respect neither would name' Kaelen–Zen dynamic is a SEASON destination, not a starting state. The at-sea routines and thought pools describe the crew AFTER some days aboard — during Episode 1 day one, the authored script is the only source.",
+    "The Daughter and her at-sea/in-port entries activate at ep2_end. Before that she may appear at Saltwatch as street-level ambient only (see her pre_join_note).",
+    "The Owl has no thought pool BY DESIGN — tap yields a tell. Do not add thoughts later without a canon decision.",
+    "Episode days: the authored timeline overrides all context routines. The director's only job those days is Tier 2 ripples.",
+    "Crew copresent slots (shared meals, watches) are the campfire windows — the director may generate small crew beats there ONLY via the escalation mechanism (propose → Senthil approves) until trust in the pipeline is established.",
+    "Kaelen's witness_mass stays near zero on purpose (no narrative footprint — canon). Do not let analytics-driven systems 'promote' visibility mechanics onto him that contradict it."
+  ]
+}

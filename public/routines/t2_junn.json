@@ -1,0 +1,42 @@
+{
+  "agent": "t2_junn",
+  "week": [
+    {
+      "day": "*",
+      "t": "04:30",
+      "do": "out with the crews before light",
+      "at": "farwatch/quay"
+    },
+    {
+      "day": "*",
+      "t": "14:00",
+      "do": "catch in, tally, the fee argument starts again at the same bench",
+      "at": "farwatch/quay",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "20:00",
+      "do": "the quay tavern. louder than he means to be about the winter fee",
+      "at": "farwatch/quay",
+      "copresent_note": "tavern node — overheard/wiretap anchor for farwatch"
+    },
+    {
+      "day": "d3",
+      "t": "11:00",
+      "do": "sells to the keeper at friendly prices and pretends it's haggling",
+      "at": "farwatch/quay",
+      "copresent": [
+        "t2_ilsa"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±25min",
+    "skip_chance": 0.05,
+    "variant_pool": [
+      "ties the knot, unties it, ties it",
+      "gives half his lunch away and calls it not hungry"
+    ]
+  }
+}

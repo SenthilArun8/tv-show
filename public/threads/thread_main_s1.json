@@ -1,0 +1,10 @@
+{
+  "$comment": "t1_daughter deliberately excluded from `agents` — this manifest has no per-day gating, and she doesn't join until ep2_end (D2 18:00). Add her once thread membership can be date-gated; until then the map-level active_from gate is what keeps her off-screen, this file just shouldn't hand her camera-follow duty early.",
+  "id": "thread_main_s1",
+  "title": "The Crew",
+  "kind": "authored",
+  "line": "A scribe who left her route, a dropout with a bag of fading things, a captain who asks the price. Later: a girl with a plan.",
+  "agents": ["t1_elara", "t1_zen", "t1_kaelen", "t1_owl"],
+  "beats": [],
+  "status": "active"
+}

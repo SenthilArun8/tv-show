@@ -1,0 +1,48 @@
+{
+  "agent": "t2_nissa",
+  "week": [
+    {
+      "day": "*",
+      "t": "07:00",
+      "do": "first messages of the morning, quay end to quay end",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_fenn"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "13:00",
+      "do": "eats whatever Sela pushes across the counter, denies being hungry",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_sela"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "19:30",
+      "do": "her bollard. names the ships coming in under her breath",
+      "at": "the_gate/harbourfront",
+      "state": "idle"
+    },
+    {
+      "day": "d7",
+      "t": "10:00",
+      "do": "walks the whole eastern road to watch the light from below. tells no one",
+      "at": "the_watch/the_light",
+      "copresent": [
+        "t2_ilsa"
+      ],
+      "skip_chance": 0.3
+    }
+  ],
+  "jitter": {
+    "time": "±30min",
+    "skip_chance": 0.08,
+    "variant_pool": [
+      "detours to watch a hull she doesn't know yet",
+      "races the rain and wins"
+    ]
+  }
+}

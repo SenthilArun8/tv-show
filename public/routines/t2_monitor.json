@@ -1,0 +1,41 @@
+{
+  "agent": "t2_monitor",
+  "week": [
+    {
+      "day": "*",
+      "t": "06:00",
+      "do": "opens the instrument post, takes the dawn readings twice",
+      "at": "the_gate/section_twelve"
+    },
+    {
+      "day": "*",
+      "t": "14:00",
+      "do": "walks the Section Twelve span with the field ledger",
+      "at": "the_gate/section_twelve"
+    },
+    {
+      "day": "*",
+      "t": "21:00",
+      "do": "copies the day into the private duplicate ledger by lamplight",
+      "at": "the_gate/section_twelve",
+      "state": "idle"
+    },
+    {
+      "day": "d2",
+      "t": "10:00",
+      "do": "delivers the weekly report to the records hall in person, waits, is told it has been received",
+      "at": "the_seat/records_hall",
+      "copresent": [
+        "t2_veyla"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±10min",
+    "skip_chance": 0.01,
+    "variant_pool": [
+      "re-calibrates an instrument that was not wrong",
+      "practices phrasing the report aloud on the walk"
+    ]
+  }
+}

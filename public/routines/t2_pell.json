@@ -1,0 +1,44 @@
+{
+  "agent": "t2_pell",
+  "week": [
+    {
+      "day": "*",
+      "t": "07:30",
+      "do": "opens the departures window, aligns stamp and ink before the first customer",
+      "at": "the_gate/harbourfront"
+    },
+    {
+      "day": "*",
+      "t": "12:30",
+      "do": "eats at Sela's net-shed counter, same stool",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_sela",
+        "t2_nissa"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "17:45",
+      "do": "files the day in perfect thirds, last to leave the office row",
+      "at": "the_gate/harbourfront"
+    },
+    {
+      "day": "d4",
+      "t": "16:00",
+      "do": "walks new circulars up to the citadel offices, takes the long stair",
+      "at": "the_gate/citadel",
+      "copresent": [
+        "t2_halden"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±15min",
+    "skip_chance": 0.03,
+    "variant_pool": [
+      "re-inks the stamp pad twice",
+      "waits out a squall under the colonnade"
+    ]
+  }
+}

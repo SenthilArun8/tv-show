@@ -1,0 +1,44 @@
+{
+  "agent": "t2_tess",
+  "week": [
+    {
+      "day": "*",
+      "t": "08:00",
+      "do": "opens the loft shutters, takes in the morning's mending",
+      "at": "the_gate/harbourfront"
+    },
+    {
+      "day": "*",
+      "t": "15:00",
+      "do": "works by the window light. hums three notes. stops",
+      "at": "the_gate/harbourfront",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "19:00",
+      "do": "brings finished work down through Fenn's shop, stays for exactly one cup",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_fenn"
+      ]
+    },
+    {
+      "day": "d6",
+      "t": "09:30",
+      "do": "market morning — buys thread she doesn't need from the same stall",
+      "at": "the_gate/market",
+      "copresent": [
+        "t2_sela"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±20min",
+    "skip_chance": 0.05,
+    "variant_pool": [
+      "mends a net left on her rail by no one who will admit to it",
+      "watches a navigator's boat longer than a sail-mender needs to"
+    ]
+  }
+}

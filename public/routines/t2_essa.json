@@ -1,0 +1,39 @@
+{
+  "agent": "t2_essa",
+  "week": [
+    {
+      "day": "*",
+      "t": "07:00",
+      "do": "tea. two cups set, one used",
+      "at": "north_hold/the_old_lane",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "10:00",
+      "do": "garden work, narrating to the plants at conversational pace",
+      "at": "north_hold/the_old_lane",
+      "state": "idle"
+    },
+    {
+      "day": "d2",
+      "t": "14:00",
+      "do": "walks to the North Hold registry about the lane designation. is told to come back. comes back",
+      "at": "north_hold/registry"
+    },
+    {
+      "day": "d5",
+      "t": "15:00",
+      "do": "sweeps the whole lane's stones, not just her own",
+      "at": "north_hold/the_old_lane"
+    }
+  ],
+  "jitter": {
+    "time": "±30min",
+    "skip_chance": 0.05,
+    "variant_pool": [
+      "deadheads flowers that had a day left in them anyway",
+      "pauses at the gate of the house down the lane, then doesn't"
+    ]
+  }
+}

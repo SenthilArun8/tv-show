@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stillwater Archives — Live Feed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="shell">
+
+  <!-- BACKGROUND: parchment + drifting cloud fog, reads as "ocean" beneath the map -->
+  <img id="bg-clouds" src="./bg/parchment-clouds.svg" alt="" aria-hidden="true">
+
+  <!-- MAP -->
+  <div id="map" role="application" aria-label="Archipelago Map"></div>
+
+  <!-- A2.1: paper grain, above canvas, below chrome -->
+  <div id="paper-grain" aria-hidden="true"></div>
+
+  <!-- R4: map-anchored cards that must stay crisp (grain-exempt) -->
+  <div id="map-cards"></div>
+
+  <!-- OVERLAY LAYER -->
+  <div id="overlay">
+    <div id="clock-chip" class="chrome"><span id="clock-display">--:-- --</span></div>
+
+    <!-- Subtitle -->
+    <div class="ghost-ui chrome" id="subtitle">
+      <div class="dlg" id="dlg-text">"Did you really think the Empire wouldn't look here, Zen?"</div>
+    </div>
+
+    <div id="quick-actions" class="chrome">
+      <button class="icon-btn" id="inv-btn" onclick="toggleMini('inv')" aria-label="Inventory">👜</button>
+      <button class="icon-btn" id="focus-btn" onclick="toggleMini('focus')" aria-label="Focus Lens">🔎</button>
+      <button class="icon-btn" id="chronicle-trigger" aria-label="The Chronicle">📜</button>
+      <button class="icon-btn" id="audio-mute-toggle" aria-label="Mute ambient audio">🔊</button>
+    </div>
+
+    <div class="ghost-ui mini-drawer" id="inv-drawer">Bag · Cipher Lens · Water Token</div>
+    <div class="ghost-ui mini-drawer" id="focus-drawer">Scroll · Panel 1 · Panel 2</div>
+
+    <!-- B6 scaffold: thread selector (bottom-right chrome slot) -->
+    <button class="ghost-ui chrome" id="thread-selector" aria-haspopup="listbox" aria-expanded="false">ROAMING</button>
+    <div class="ghost-ui" id="thread-list" role="listbox"></div>
+
+    <!-- Audio Bar (very bottom strip) -->
+    <div id="audio-bar" class="chrome">
+      <span class="ab-label">Audio Stream</span>
+      <span class="ab-sep">›</span>
+      <span class="ab-text" id="audio-text">Low tension drone / Rain hitting wooden docks</span>
+      <span class="ab-token" id="token-display">Token 847 / 1000</span>
+    </div>
+
+  </div><!-- /overlay -->
+</div><!-- /shell -->
+
+<script type="module" src="/src/main.ts"></script>
+
+<script>
+  /* ── TINY INVENTORY / LENS BUTTONS ── */
+  window.toggleMini = function(id) {
+    const drawer = document.getElementById(id === 'inv' ? 'inv-drawer' : 'focus-drawer');
+    const btn = document.getElementById(id === 'inv' ? 'inv-btn' : 'focus-btn');
+    const otherId = id === 'inv' ? 'focus' : 'inv';
+    const otherDrawer = document.getElementById(otherId === 'inv' ? 'inv-drawer' : 'focus-drawer');
+    const otherBtn = document.getElementById(otherId === 'inv' ? 'inv-btn' : 'focus-btn');
+
+    const opening = !drawer.classList.contains('show');
+    drawer.classList.toggle('show', opening);
+    btn.classList.toggle('active', opening);
+    otherDrawer.classList.remove('show');
+    otherBtn.classList.remove('active');
+  }
+
+  /* ── DIALOGUE CYCLING ── */
+  const dialogues = [
+    '"Did you really think the Empire wouldn\'t look here, Zen?"',
+    '"The archives don\'t care who wins wars, only who tells the story."',
+    '"Keep moving. They\'ve already triangulated our position."',
+    '"Stillwater was never just a place. It was a test."',
+  ];
+  let dIdx = 0;
+  const dlgText = document.getElementById('dlg-text');
+  dlgText.style.transition = 'opacity 0.9s';
+
+  setInterval(() => {
+    dlgText.style.opacity = '0';
+    setTimeout(() => {
+      dIdx = (dIdx + 1) % dialogues.length;
+      dlgText.textContent = dialogues[dIdx];
+      dlgText.style.opacity = '1';
+    }, 900);
+  }, 7000);
+
+  /* ── TOKEN COUNTDOWN ── */
+  let token = 847;
+  const tokenEl = document.getElementById('token-display');
+  setInterval(() => {
+    if (token > 0) token = Math.max(0, token - Math.floor(Math.random() * 3));
+    tokenEl.textContent = `Token ${token} / 1000`;
+  }, 2500);
+</script>
+</body>
+</html>

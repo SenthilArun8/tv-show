@@ -1,0 +1,44 @@
+{
+  "agent": "t2_ilsa",
+  "week": [
+    {
+      "day": "*",
+      "t": "05:45",
+      "do": "dawn watch, logs the night's passages, trims the wick before it needs it",
+      "at": "the_watch/the_light"
+    },
+    {
+      "day": "*",
+      "t": "17:30",
+      "do": "lights the lamp early. stands where she can hear the water decide things",
+      "at": "the_watch/the_light",
+      "state": "idle"
+    },
+    {
+      "day": "d3",
+      "t": "11:00",
+      "do": "provisions walk down to Farwatch quay, argues fish prices as a social visit",
+      "at": "farwatch/quay",
+      "copresent": [
+        "t2_junn"
+      ]
+    },
+    {
+      "day": "d7",
+      "t": "10:00",
+      "do": "polishes the lens glass whether it needs it or not. sometimes there is a child on the rocks below. she logs the hulls louder those days",
+      "at": "the_watch/the_light",
+      "copresent": [
+        "t2_nissa"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±15min",
+    "skip_chance": 0.02,
+    "variant_pool": [
+      "answers a question a beat late",
+      "writes the log in a fuller hand than regulation requires"
+    ]
+  }
+}

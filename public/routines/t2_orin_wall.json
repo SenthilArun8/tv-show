@@ -1,0 +1,7 @@
+{
+  "agent": "t2_orin_wall",
+  "week": [
+    { "day": "*", "t": "06:00", "do": "sits at the base of the outer district wall", "at": "the_gate/outer_district_wall", "state": "idle" }
+  ],
+  "jitter": { "time": "±0min", "skip_chance": 0.0, "variant_pool": [] }
+}

@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-001",
+        "min_band": "archipelago",
+        "mark_style": "glyph",
+        "entry": {
+          "title": "A Salt-Stained Ledger",
+          "doc_type": "imperial",
+          "body": "Manifest fragments from a Cradle customs house, listing cargo that never arrived. The final entry is dated three days after the harbor's official closure."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [-126.62, 11.29] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-002",
+        "min_band": "island",
+        "mark_style": "ruin",
+        "entry": {
+          "title": "The Listening Stones",
+          "doc_type": "note",
+          "body": "A ring of worked basalt on Fadewater, older than any settlement record. Sound behaves strangely at its center — some say the stones remember conversations spoken decades ago."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [80.19, -14.99] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-003",
+        "min_band": "island",
+        "mark_style": "wreck",
+        "entry": {
+          "title": "The Wreck of the Farsight",
+          "doc_type": "note",
+          "body": "A skiff's ribs, half-buried in the shallows off The Drift. Local account holds it tried to outrun the fraying and lost."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [69.41, -58.39] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-004",
+        "min_band": "world",
+        "mark_style": "beacon",
+        "entry": {
+          "title": "A Light With No Keeper",
+          "doc_type": "note",
+          "body": "Charts mark a beacon on Whorl's eastern point. No keeper has been assigned to it in living memory, yet ships report it burning on the worst nights."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [89.24, 51.62] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-005",
+        "min_band": "city",
+        "mark_style": "plaque",
+        "entry": {
+          "title": "Citadel Cornerstone",
+          "doc_type": "imperial",
+          "body": "A foundation plaque near The Gate's citadel quarter, its inscription chiseled out and never replaced. Archivists disagree on what it once said."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [-126.69, 11.33] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-006",
+        "min_band": "archipelago",
+        "mark_style": "glyph",
+        "entry": {
+          "title": "Weathercarved Marker",
+          "doc_type": "note",
+          "body": "A boundary stone on Stillwater, its script worn to suggestion. Comparative work with the harbour master's ledger has yet to yield a full translation."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [-29.94, -11.47] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-007",
+        "min_band": "island",
+        "mark_style": "grove",
+        "entry": {
+          "title": "The Quiet Grove",
+          "doc_type": "note",
+          "body": "A stand of pale trees on Highmark that does not appear on any survey predating the last generation. Locals avoid it after dusk."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [-52.08, -43.31] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "disc-008",
+        "min_band": "island",
+        "mark_style": "marker",
+        "entry": {
+          "title": "Upreach Waystone",
+          "doc_type": "imperial",
+          "body": "A worn milestone on Upreach's western trail. The distance carved into it no longer matches the road it sits beside."
+        }
+      },
+      "geometry": { "type": "Point", "coordinates": [-117.24, 17.81] }
+    }
+  ]
+}

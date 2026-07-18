@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "district": "Citadel", "type": "core" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[19.98, 9.98], [20.03, 9.98], [20.03, 10.04], [19.98, 10.04], [19.98, 9.98]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district": "Harbourfront", "type": "port" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[20.03, 9.95], [20.09, 9.95], [20.09, 10.0], [20.03, 10.0], [20.03, 9.95]]]
+      }
+    }
+  ]
+}

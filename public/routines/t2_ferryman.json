@@ -1,0 +1,33 @@
+{
+  "agent": "t2_ferryman",
+  "week": [
+    {
+      "day": "*",
+      "t": "06:30",
+      "do": "first crossing of the morning, whoever's waiting",
+      "at": "span/the_crossing"
+    },
+    {
+      "day": "*",
+      "t": "12:00",
+      "do": "eats on the water between banks, lets the current hold the pole's work for a minute",
+      "at": "span/the_crossing",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "18:45",
+      "do": "last crossing at dusk. ties up. stands on the near bank a while before walking anywhere",
+      "at": "span/the_crossing",
+      "state": "idle"
+    }
+  ],
+  "jitter": {
+    "time": "±20min",
+    "skip_chance": 0,
+    "variant_pool": [
+      "repairs a plank that would have held another year",
+      "raises a hand to a boat he knows before it's close enough to know"
+    ]
+  }
+}

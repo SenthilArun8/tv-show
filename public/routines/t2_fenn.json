@@ -1,0 +1,48 @@
+{
+  "agent": "t2_fenn",
+  "week": [
+    {
+      "day": "*",
+      "t": "07:30",
+      "do": "opens the chandlery, tests the day's rope stock across his knuckles",
+      "at": "the_gate/harbourfront"
+    },
+    {
+      "day": "*",
+      "t": "12:45",
+      "do": "counter trade, pointing instead of writing, all day",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_nissa"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "19:00",
+      "do": "one cup with Maren when she brings the mending down. neither says much. it's the good part of the day",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_tess"
+      ],
+      "state": "idle"
+    },
+    {
+      "day": "d6",
+      "t": "10:00",
+      "do": "market morning — buys stock, hears everything, repeats nothing",
+      "at": "the_gate/market",
+      "copresent": [
+        "t2_sela",
+        "t2_quenna"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±15min",
+    "skip_chance": 0.03,
+    "variant_pool": [
+      "dusts the shelf with the carved float on it, does not move the float",
+      "turns down work with a friendliness that ends the conversation"
+    ]
+  }
+}

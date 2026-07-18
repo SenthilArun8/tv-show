@@ -1,0 +1,22 @@
+{
+  "$comment": "Round 6 Stage 2: Saltwatch has no settlement point in settlements.geojson yet. Positions below are derived from the Saltwatch island polygon in islands.geojson (coastal point facing the Cradle→Stillwater sea lane, central platform inland of it, storage platform adjacent along the shore) — approximated:true on every waypoint here. near_settlement:\"Saltwatch\" is set on each so resolution auto-upgrades to Senthil's real QGIS point the moment it lands in settlements.geojson (see waypointGraph.ts resolution order) — no code change needed then, just re-run the bakes.",
+  "district": "saltwatch",
+  "waypoints": {
+    "dock": { "near_settlement": "Saltwatch", "coords": [-104.9829, -8.7957], "approximated": true },
+    "central_platform": { "near_settlement": "Saltwatch", "offset": [0.144, -1.191], "coords": [-104.8382, -9.9870], "approximated": true },
+    "storage_platform": { "near_settlement": "Saltwatch", "offset": [0.830, -0.201], "coords": [-104.1526, -8.9971], "approximated": true },
+    "off_saltwatch": { "coords": [-102.2260, -6.9188], "approximated": true }
+  },
+  "locations": {
+    "saltwatch/dock": "dock",
+    "saltwatch/central_platform": "central_platform",
+    "saltwatch/storage_platform": "storage_platform",
+    "open_water/off_saltwatch": "off_saltwatch"
+  },
+  "routes": {
+    "dock|central_platform": [["dock", "central_platform"]],
+    "central_platform|storage_platform": [["central_platform", "storage_platform"]],
+    "dock|storage_platform": [["dock", "storage_platform"]],
+    "dock|off_saltwatch": [["dock", "off_saltwatch"]]
+  }
+}

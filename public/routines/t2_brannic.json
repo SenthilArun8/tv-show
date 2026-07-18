@@ -1,0 +1,47 @@
+{
+  "agent": "t2_brannic",
+  "week": [
+    {
+      "day": "*",
+      "t": "06:15",
+      "do": "opens the works yard, first count of the crew",
+      "at": "the_gate/citadel",
+      "copresent": [
+        "t2_dovan"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "12:15",
+      "do": "walks the crew down to the net-shed, eats standing, pays for two who are short",
+      "at": "the_gate/harbourfront",
+      "copresent": [
+        "t2_sela",
+        "t2_dovan"
+      ]
+    },
+    {
+      "day": "*",
+      "t": "18:00",
+      "do": "second count at shift-end. slower than the first",
+      "at": "the_gate/citadel"
+    },
+    {
+      "day": "d4",
+      "t": "15:00",
+      "do": "quota numbers up to the citadel offices. rounds nothing, phrases carefully",
+      "at": "the_gate/citadel",
+      "copresent": [
+        "t2_halden"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±15min",
+    "skip_chance": 0.03,
+    "variant_pool": [
+      "the fruit jar comes out. no comment is made",
+      "checks a wall his crew fixed last month, touches it once"
+    ]
+  }
+}

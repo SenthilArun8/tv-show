@@ -1,0 +1,43 @@
+{
+  "agent": "t2_quenna",
+  "week": [
+    {
+      "day": "*",
+      "t": "06:00",
+      "do": "opens the granary, chews one grain from the new sacks, spits, nods",
+      "at": "eastfield/granary"
+    },
+    {
+      "day": "*",
+      "t": "13:00",
+      "do": "tally work at the high desk. the string at her belt gains a knot or two",
+      "at": "eastfield/granary",
+      "state": "idle"
+    },
+    {
+      "day": "*",
+      "t": "19:00",
+      "do": "walks the store rows with a lamp before locking. counts differently than the ledger does",
+      "at": "eastfield/granary",
+      "state": "idle"
+    },
+    {
+      "day": "d6",
+      "t": "08:00",
+      "do": "market cart to The Gate, sells, listens more than she talks",
+      "at": "the_gate/market",
+      "copresent": [
+        "t2_sela",
+        "t2_tess"
+      ]
+    }
+  ],
+  "jitter": {
+    "time": "±20min",
+    "skip_chance": 0.04,
+    "variant_pool": [
+      "re-knots a knot that slipped",
+      "stands in the doorway reading the sky like a notice board"
+    ]
+  }
+}
